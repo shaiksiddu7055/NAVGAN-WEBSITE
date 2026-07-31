@@ -1,0 +1,352 @@
+# NAVGAN-WEBSITE
+<!-- Copyright (C) Microsoft Corporation. All rights reserved. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NavGan & Associates</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#f4f6f9;
+    color:#333;
+    line-height:1.6;
+}
+
+nav{
+    background:#062046;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#d4a017;
+}
+
+header{
+    background:linear-gradient(rgba(11,45,92,.85),rgba(11,45,92,.85)),
+    url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1600&q=80');
+    background-size:cover;
+    background-position:center;
+    color:#fff;
+    text-align:center;
+    padding:100px 20px;
+}
+
+header h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+header h3{
+    color:#d4a017;
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    background:#d4a017;
+    color:#fff;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    margin-top:15px;
+}
+
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:60px 20px;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:30px;
+    color:#0b2d5c;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#0b2d5c;
+    margin-bottom:10px;
+}
+
+.team{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.team-member{
+    background:#fff;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+.team-member h4{
+    color:#0b2d5c;
+}
+
+.client-box{
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    background:#0b2d5c;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.contact{
+    background:#fff;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+footer{
+    background:#0b2d5c;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    border-radius:50px;
+    font-weight:bold;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#team">Leadership</a>
+<a href="#clientconnect">Client Connect</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<header>
+<h1>NavGan & Associates</h1>
+<h3>New Beginnings, Trusted Partners</h3>
+<p>Taxation, Audit, Compliance & Corporate Advisory Services</p>
+<a href="#contact" class="btn">Book Consultation</a>
+</header>
+
+<section id="about">
+<h2 class="section-title">About Our Firm</h2>
+<p>
+NavGan & Associates is a professional consultancy delivering statutory compliance,
+auditing, structured corporate advisory, direct and indirect taxation services,
+financial planning, GST compliance, audit support and business registrations.
+</p>
+</section>
+
+<section id="services">
+<h2 class="section-title">Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Income Tax Services</h3>
+<p>Individual, Corporate, Partnership, Trust & NGO Tax Filings.</p>
+</div>
+
+<div class="card">
+<h3>GST Services</h3>
+<p>GST Registration, Returns, Reconciliation and Notice Handling.</p>
+</div>
+
+<div class="card">
+<h3>Audit & Assurance</h3>
+<p>Statutory Audit, Tax Audit and Internal Audit Services.</p>
+</div>
+
+<div class="card">
+<h3>Financial Advisory</h3>
+<p>CMA Reports, Financial Projections and Loan Documentation.</p>
+</div>
+
+<div class="card">
+<h3>Business Registration</h3>
+<p>LLP, Proprietorship, Partnership, MSME and ROC Compliance.</p>
+</div>
+
+<div class="card">
+<h3>RERA Services</h3>
+<p>RERA Registration and Compliance Support.</p>
+</div>
+
+</div>
+</section>
+
+<section id="team">
+<h2 class="section-title">Leadership Team</h2>
+
+<div class="team">
+
+<div class="team-member">
+<h4>Ganesh Babu Kanisetty</h4>
+<p>Chartered Accountant</p>
+</div>
+
+<div class="team-member">
+<h4>Naveen Teja Murugudu</h4>
+<p>Chartered Accountant</p>
+</div>
+
+<div class="team-member">
+<h4>Aslam Shaik</h4>
+<p>MBA Finance</p>
+</div>
+
+<div class="team-member">
+<h4>Chandudhar Reddy Kailasam</h4>
+<p>Chartered Accountant</p>
+</div>
+
+<div class="team-member">
+<h4>Murali Krishna Reddy Gunnam</h4>
+<p>Chartered Accountant</p>
+</div>
+
+</div>
+</section>
+
+<section id="clientconnect">
+<h2 class="section-title">Client Connect</h2>
+
+<div class="client-box">
+
+<form>
+
+<input type="text" placeholder="Client Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Mobile Number" required>
+
+<input type="text" placeholder="Required Service">
+
+<textarea rows="5" placeholder="Describe Your Requirement"></textarea>
+
+<button type="submit">Submit Request</button>
+
+</form>
+
+</div>
+</section>
+
+<section id="contact">
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+
+<p><strong>Email:</strong> navgan.associates@gmail.com</p>
+
+<br>
+
+<p>
+<strong>Nellore Office:</strong><br>
+Prasanthi Nagar, Ram Nagar, Mypadu Road,<br>
+Near DGP Kalyanamandapam,<br>
+Nellore, Andhra Pradesh - 524002
+</p>
+
+<br>
+
+<p><strong>Mobile:</strong> +91 93988 35464</p>
+
+<br>
+
+<p>
+<strong>Bangalore Office:</strong><br>
+No. 7, 5th Cross, HMR Layout,<br>
+Gokula Extension, Mathikere,<br>
+Bangalore - 560054
+</p>
+
+<br>
+
+<p><strong>Mobile:</strong> +91 96405 85097 | +91 90593 16261</p>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 NavGan & Associates. All Rights Reserved.</p>
+</footer>
+
+<a href="https://wa.me/919398835464" class="whatsapp">
+WhatsApp
+</a>
+
+</body>
+</html>
